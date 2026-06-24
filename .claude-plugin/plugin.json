@@ -1,0 +1,21 @@
+{
+  "name": "gwdg-hpc",
+  "description": "Practical guide for using the GWDG / NHR-Nord@Göttingen HPC cluster (Emmy & Grete) across SCC, KISSKI, NHR, and REACT accounts — SSH, Slurm, partitions, storage, Lmod modules, conda/Apptainer, and Hugging Face models.",
+  "version": "1.0.0",
+  "author": {
+    "name": "lkaesberg",
+    "url": "https://github.com/lkaesberg"
+  },
+  "homepage": "https://github.com/lkaesberg/gwdg-gipplab-skill",
+  "keywords": [
+    "hpc",
+    "gwdg",
+    "nhr",
+    "slurm",
+    "scc",
+    "kisski",
+    "emmy",
+    "grete",
+    "skill"
+  ]
+}

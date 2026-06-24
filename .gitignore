@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (for any local tooling)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
